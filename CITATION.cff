@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this research artifact, please cite the accompanying article.
+type: dataset
+title: 'Large Language Models for Static Software Analysis: A Scoping Review — Research
+  Artifact'
+authors:
+- family-names: Silva
+  given-names: Yasmin das Neves
+- family-names: Silva
+  given-names: Gustavo Vitor da
+- family-names: Ribeiro
+  given-names: Marcio
+- family-names: Siqueira
+  given-names: Bento Rafael
+- family-names: Silva
+  given-names: Samira Santos da
+repository-code: https://github.com/californi/LLMs-StaticSoftwareAnalysis-ScopingReview-SBQS2026
+preferred-citation:
+  type: conference-paper
+  authors:
+  - family-names: Silva
+    given-names: Yasmin das Neves
+  - family-names: Silva
+    given-names: Gustavo Vitor da
+  - family-names: Ribeiro
+    given-names: Marcio
+  - family-names: Siqueira
+    given-names: Bento Rafael
+  - family-names: Silva
+    given-names: Samira Santos da
+  title: 'Large Language Models for Static Software Analysis: A Scoping Review'
+  collection-title: Brazilian Symposium on Software Quality (SBQS)
+  year: 2026
+  url: https://sol.sbc.org.br/index.php/sbqs/article/view/47803
+  doi: 10.5753/sbqs.2026.32684
